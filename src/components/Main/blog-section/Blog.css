@@ -1,0 +1,125 @@
+.main-sections {
+  padding-bottom: 80px; /* prostor ispod da se ne lepi sekcija */
+}
+
+.blog-header {
+  display: flex;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 35px;
+  font-weight: 500;
+  margin-left: 15px;
+  color: #101828;
+}
+
+.row {
+  padding: 0 20px;
+}
+
+.blog-content p {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.blog-stats {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.blog-stats .stat h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #101828;
+}
+
+.blog-stats .stat p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+}
+
+.blog-image img {
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.blog-milestone {
+  font-size: 36px;
+  font-weight: 600;
+  font-weight: 700;
+  padding: 8px 0;
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #101828;
+}
+
+.blog-content p {
+  font-size: 18px;
+  color: #667085;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.blog-content a {
+  color: #355070;
+  text-decoration: underline;
+}
+
+.blog-content h4 {
+  color: #101828;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.blog-image img {
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.btn-read-more {
+  font-size: 20px;
+  /*background: linear-gradient(180deg, #233250 0%, #101828 100%); */
+  background-color: #101828;
+  color: white;
+  border-radius: 8px;
+  padding: 16px 24px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-read-more:hover {
+  background: linear-gradient(135deg, #243961, #101828);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 567px) {
+  .blog-content h3 {
+    font-size: 20px !important;
+    padding-bottom: 0 !important;
+    margin-bottom: 15px !important;
+  }
+  .blog-content h4 {
+    font-size: 20px !important;
+  }
+  .blog-content p {
+    font-size: 15px;
+  }
+  .btn-read-more {
+    height: 35px;
+    width: 104px;
+    font-size: 15px;
+    padding: 0;
+  }
+}

@@ -1,0 +1,10 @@
+.main {
+  padding-left: clamp(20px, 5%, 80px);
+  padding-right: clamp(20px, 5%, 80px);
+  margin-top: 6vh;
+  width: 100%;
+}
+
+.main-sections {
+  padding-bottom: 80px; /* prostor ispod da se ne lepi sekcija */
+}

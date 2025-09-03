@@ -1,0 +1,132 @@
+.shop-header {
+  display: flex;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.shop-section-container {
+  padding-left: 0 !important ;
+  padding-right: 0 !important;
+}
+
+.section-title {
+  font-size: 35px;
+  font-weight: 500;
+  margin-left: 15px;
+  color: #101828;
+}
+
+.row {
+  padding: 0 20px;
+}
+
+.shop-products {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  margin-left: 21px;
+  margin-right: 21px;
+}
+
+.shop-product img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tight-grid .row {
+  padding-left: 9px !important;
+  padding-right: 9px !important;
+}
+
+.shop-categories {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  font-size: 20px;
+  font-weight: 600;
+  flex-wrap: nowrap; /* Sprečava prelamanje u novi red */
+  overflow-x: auto; /* Omogućava horizontalno skrolovanje */
+  -webkit-overflow-scrolling: touch; /* Za glatko skrolovanje na mobilnim uređajima */
+  padding: 10px 0;
+}
+
+.shop-categories li {
+  padding: 10px 20px;
+  cursor: pointer;
+  white-space: nowrap; /* Sprečava da tekst prelomi u više redova */
+}
+.shop-categories li:not(.active) {
+  color: #000000b2; /* crna sa 70% providnosti */
+}
+.shop-tabs {
+  display: flex;
+  justify-content: center;
+}
+
+.shop-view-more {
+  text-align: right;
+  margin-top: 10px;
+  padding-right: 20px;
+}
+
+.shop-view-more a {
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  color: #101828;
+}
+
+.shop-view-more a:hover {
+  color: #3366cc;
+  text-decoration: underline;
+}
+
+.shop-subtitle {
+  padding-left: 21px;
+  padding-top: 40px;
+  font-size: 35px;
+  font-weight: 600;
+  font-style: "Semi-bold";
+}
+
+.active {
+  font-size: 20px;
+  font-style: "Semi-bold";
+  color: white;
+  background: #101828; /* donja boja */
+  background-image: linear-gradient(
+    rgba(35, 50, 80, 0.8),
+    rgba(35, 50, 80, 0.8)
+  );
+  border-radius: 8px;
+  padding: 15px 25px;
+  cursor: pointer;
+}
+
+@media (max-width: 608px) {
+  .shop-categories {
+    gap: 2px !important;
+    padding: 3px 0 !important;
+  }
+
+  .shop-categories li {
+    padding: 4px 8px !important; /* pregazi bootstrap */
+    font-size: 16px !important;
+  }
+
+  .shop-categories li.active {
+    font-size: 16px !important;
+    padding: 6px 10px !important;
+  }
+  .section-title {
+    font-size: 20px !important;
+    margin-left: 5px !important;
+    margin-bottom: 0 !important;
+  }
+  .shop-subtitle {
+    font-size: 15px !important;
+    padding: 0 !important;
+    margin: 20px 0 20px 20px !important;
+  }
+}

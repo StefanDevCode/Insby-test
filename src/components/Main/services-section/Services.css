@@ -1,0 +1,77 @@
+.service-header {
+  display: flex;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 35px;
+  font-weight: 500;
+  margin-left: 15px;
+  color: #101828;
+}
+
+.row {
+  padding: 0 20px;
+}
+
+/* Grid kontejner */
+.services-grid-products {
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  margin-left: 21px;
+  margin-right: 21px;
+}
+
+/* Stretch za kolone */
+.row.g-3 {
+  display: flex; /* grid pretvaramo u flex */
+  align-items: stretch; /* kolone iste visine */
+}
+
+.col-md-8,
+.col-md-4 {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Adoption kartica da prati punu visinu */
+.adoption-card {
+  flex: 1; /* rastegni unutar svoje kolone */
+  display: flex;
+}
+
+/* Mobile – adoption postaje landscape */
+@media (max-width: 768px) {
+  .adoption-card {
+    flex: unset; /* reset na mobu */
+  }
+
+  .adoption-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    object-position: 50% 78%;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .col-md-4.adoption-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .col-md-4.adoption-col .service-card-wrapper {
+    height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .adoption-col .service-card img {
+    object-position: center 80%; /* pas u sredini */
+  }
+}

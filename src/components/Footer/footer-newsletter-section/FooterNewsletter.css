@@ -1,0 +1,97 @@
+.text-newsletter {
+  color: #cecece;
+  font-size: 20px;
+}
+
+.cutom-email-input-newsletter {
+  width: 100%;
+  background-color: #dedede;
+  border: none;
+  margin-right: 10px;
+}
+
+@media (max-width: 575.98px) {
+  .cutom-email-input-newsletter {
+    margin-bottom: 10px; /* razmak između inputa i dugmeta na malim ekranima */
+  }
+}
+
+@media (min-width: 576px) {
+  .cutom-email-input-newsletter {
+    width: 280px; /* na većim ekranima */
+    margin-bottom: 0; /* nema razmaka kada su u istom redu */
+    margin-right: 10px; /* razmak desno, pored dugmeta */
+  }
+}
+
+.cutom-email-input-newsletter::placeholder {
+  font-size: 16px;
+  opacity: 1;
+}
+
+.btn-subscribe {
+  background-color: #d0d5dd !important;
+  border-radius: 8px !important;
+  min-width: 115px;
+  width: 100%; /* mobilno default */
+}
+
+@media (min-width: 576px) {
+  .btn-subscribe {
+    width: auto; /* na većim ekranima dugme se ponaša prirodno */
+  }
+}
+
+.custom-text-footer-wagging-tails {
+  color: #cecece;
+  padding-top: 32px;
+}
+
+.shop-title-footer {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.list-shop-footer {
+  padding: 0;
+}
+
+.list-shop-footer li {
+  list-style: none;
+  padding-left: 0; /* uklanja defaultni levi razmak */
+  margin: 0;
+  margin-bottom: 12px;
+}
+
+.list-shop-footer a {
+  color: #cecece;
+  text-decoration: none;
+}
+
+.list-shop-footer a:hover {
+  color: rgb(71, 66, 63);
+  text-decoration: underline;
+}
+
+.custom-copyright {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.custom-copyright-text {
+  font-size: 16px;
+  color: #cecece;
+}
+
+.social-icons-footer {
+  display: flex;
+  gap: 24px; /* razmak između svake ikonice */
+}
+
+@media (max-width: 567px) {
+  .custom-text-footer-wagging-tails {
+    padding-top: 5px !important;
+  }
+  .text-newsletter {
+    font-size: 16px;
+  }
+}
